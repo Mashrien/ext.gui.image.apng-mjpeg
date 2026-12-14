@@ -1,0 +1,2 @@
+this plugin will supercede / override / replace / redefine
+the existing JPG/JPEG parser while adding Motion-JPEG support

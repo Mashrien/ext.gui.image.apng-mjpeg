@@ -1,0 +1,2 @@
+this plugin will supercede / override / replace / redefine the
+existing PNG parser while adding APNG (animated PNG) support

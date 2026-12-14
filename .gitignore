@@ -1,0 +1,6 @@
+bin/
+obj/
+tests/generated/
+
+BuildNumber.txt.lock
+BuildNumber.txt.*.pending
